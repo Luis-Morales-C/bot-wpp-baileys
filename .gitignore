@@ -1,0 +1,16 @@
+# Sesión de WhatsApp (credenciales privadas)
+auth_info/
+
+# Dependencias de Node.js
+node_modules/
+
+# Variables de entorno
+.env
+git init
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
